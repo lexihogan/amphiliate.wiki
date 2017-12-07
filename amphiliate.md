@@ -1,0 +1,1 @@
+Welcome to the amphiliate wiki! amphiliate is a system of code strings that show numerous ways to bypass the need for vpns if you have an updated hardware system it takes simple C++ knowledge and two strings 
